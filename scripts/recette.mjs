@@ -1,4 +1,5 @@
 import { chromium } from 'playwright'
+import { rubrics } from '../src/data/rubriques.js'
 import assert from 'node:assert/strict'
 import { mkdir, writeFile } from 'node:fs/promises'
 const url = process.argv[2] || 'http://127.0.0.1:4260/'
@@ -13,7 +14,25 @@ page.on('response', r=>{if(r.status()>=400 && r.url().startsWith(url)) failures.
 await mkdir('rapports', {recursive:true})
 try {
   check('Accueil HTTP 200', (await page.goto(url)).status()===200)
-  check('Onze rubriques', await page.locator('main > section').count()===11)
+  check('Onze rubriques', await page.locator('main section[data-rubric]').count()===11)
+  check('Sommaire des onze rubriques', await page.locator('.section-index li').count()===11)
+  const rubricIds=await page.locator('main section[data-rubric]').evaluateAll(nodes=>nodes.map(node=>node.id))
+  check('Ordre normalise S26', JSON.stringify(rubricIds)===JSON.stringify(rubrics.map(r=>r.id)))
+  check('Onze contrats action et resultat', await page.locator('.rubric-contract').count()===11)
+  check('Onze navigations precedent suivant', await page.locator('.rubric-pagination').count()===11)
+  check('Palette LN-IA claire', await page.evaluate(()=>getComputedStyle(document.documentElement).colorScheme==='light'))
+  for(const [index,rubric] of rubrics.entries()) {
+    check('Repere '+rubric.label, (await page.locator(`#${rubric.id} .rubric-label`).first().innerText()).includes(`${String(index+1).padStart(2,'0')} / 11`))
+  }
+  await page.locator('.section-index a[href="#methode"]').click()
+  await page.waitForFunction(()=>document.querySelector('.section-index a[href="#methode"]').getAttribute('aria-current')==='location')
+  check('Sommaire actif', await page.locator('.section-index a[aria-current="location"]').count()===1)
+  await page.locator('[data-projection]').click()
+  check('Projection activable', await page.locator('html').evaluate(e=>e.classList.contains('is-projection')))
+  check('Sommaire masque en projection', !(await page.locator('.section-index').isVisible()))
+  await page.locator('[data-projection]').click()
+  check('Retour au parcours', await page.locator('.section-index').isVisible())
+  await page.goto(url)
   check('Titre unique', await page.locator('h1').count()===1)
   check('Date S26', (await page.locator('.session-date').innerText()).includes('21 décembre 2026'))
   check('Cas réel', await page.locator('#titre-cas-reel').count()===1)

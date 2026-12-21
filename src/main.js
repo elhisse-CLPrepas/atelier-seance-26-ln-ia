@@ -3,6 +3,8 @@ import './styles/tokens.css'
 import './styles/base.css'
 import './styles/components.css'
 import './styles/responsive.css'
+import './styles/ln-ia.css'
+import { initRubrics } from './modules/rubriques.js'
 import { atelierS26 } from './data/atelier-s26.js'
 import { jour } from './data/calendrier.js'
 import { paquet } from './data/paquet.js'
@@ -277,6 +279,7 @@ footer.innerHTML = `
   <p><a href="${publicPath(`telechargements/${paquet.fichier}`)}" download="${paquet.fichier}">Télécharger le pack candidat ZIP</a></p>`}
   <a href="#accueil">Retour en haut</a>`
 
+initRubrics()
 initChecklist()
 initAccessibility()
 initNavigation()

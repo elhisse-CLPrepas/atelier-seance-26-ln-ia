@@ -47,3 +47,7 @@ Site : https://elhisse-clprepas.github.io/atelier-seance-26-ln-ia/
 Références techniques : https://vite.dev/guide/static-deploy et https://getbootstrap.com/docs/5.3/customize/
 
 Pour publier apres vos commits locaux : `powershell -ExecutionPolicy Bypass -File scripts/publier-github.ps1`. Le serveur distant demande SHA-256 ; le script convertit uniquement les fichiers et commits suivis vers un depot de publication local distinct, puis pousse main. Le depot de travail initial est conserve.
+
+## Norme visuelle des onze rubriques
+
+La structure LN-IA reprend S25 : sommaire 01–11, rubrique active, action et résultat attendu, précédent/suivant, mode Projection et impression. Les fonds ivoire, cartes blanches, bleu nuit et accents or sont accompagnés des polices locales Inter et Barlow Condensed. Voir `docs/07-norme-visuelle-ln-ia.md` et `AGENTS.md`.

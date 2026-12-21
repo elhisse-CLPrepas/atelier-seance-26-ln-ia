@@ -1,6 +1,6 @@
 {
   "url": "http://127.0.0.1:4260/",
-  "date": "2026-12-21T13:22:09.650Z",
+  "date": "2026-12-21T14:12:35.637Z",
   "checks": [
     {
       "name": "Accueil HTTP 200",
@@ -8,6 +8,86 @@
     },
     {
       "name": "Onze rubriques",
+      "ok": true
+    },
+    {
+      "name": "Sommaire des onze rubriques",
+      "ok": true
+    },
+    {
+      "name": "Ordre normalise S26",
+      "ok": true
+    },
+    {
+      "name": "Onze contrats action et resultat",
+      "ok": true
+    },
+    {
+      "name": "Onze navigations precedent suivant",
+      "ok": true
+    },
+    {
+      "name": "Palette LN-IA claire",
+      "ok": true
+    },
+    {
+      "name": "Repere Accueil",
+      "ok": true
+    },
+    {
+      "name": "Repere Livrables",
+      "ok": true
+    },
+    {
+      "name": "Repere Prérequis",
+      "ok": true
+    },
+    {
+      "name": "Repere Méthode",
+      "ok": true
+    },
+    {
+      "name": "Repere Démonstration",
+      "ok": true
+    },
+    {
+      "name": "Repere Atelier pratique",
+      "ok": true
+    },
+    {
+      "name": "Repere Prompt maître",
+      "ok": true
+    },
+    {
+      "name": "Repere Contrôle qualité",
+      "ok": true
+    },
+    {
+      "name": "Repere Exemple",
+      "ok": true
+    },
+    {
+      "name": "Repere Préparation de S27",
+      "ok": true
+    },
+    {
+      "name": "Repere Ressources",
+      "ok": true
+    },
+    {
+      "name": "Sommaire actif",
+      "ok": true
+    },
+    {
+      "name": "Projection activable",
+      "ok": true
+    },
+    {
+      "name": "Sommaire masque en projection",
+      "ok": true
+    },
+    {
+      "name": "Retour au parcours",
       "ok": true
     },
     {
@@ -35,11 +115,27 @@
       "ok": true
     },
     {
+      "name": "Ancre #parcours",
+      "ok": true
+    },
+    {
+      "name": "Ancre #ressources",
+      "ok": true
+    },
+    {
       "name": "Ancre #livrables",
       "ok": true
     },
     {
-      "name": "Ancre #structure",
+      "name": "Ancre #prerequis",
+      "ok": true
+    },
+    {
+      "name": "Ancre #methode",
+      "ok": true
+    },
+    {
+      "name": "Ancre #demonstration",
       "ok": true
     },
     {
@@ -55,7 +151,11 @@
       "ok": true
     },
     {
-      "name": "Ancre #ressources",
+      "name": "Ancre #exemple",
+      "ok": true
+    },
+    {
+      "name": "Ancre #preparation-s27",
       "ok": true
     },
     {

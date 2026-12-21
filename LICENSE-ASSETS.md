@@ -39,3 +39,7 @@ Avant toute intégration visuelle, documenter :
 - le droit de réutilisation ;
 - la décision du pilote humain ;
 - le texte alternatif retenu.
+
+## Polices de présentation
+
+Les fichiers locaux Inter et Barlow Condensed proviennent du support S25. Les licences SIL Open Font License sont conservées dans `src/fonts/OFL-Inter.txt` et `src/fonts/OFL-Barlow-Condensed.txt`.

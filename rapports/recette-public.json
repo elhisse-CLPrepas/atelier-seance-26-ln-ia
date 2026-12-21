@@ -1,0 +1,132 @@
+{
+  "url": "https://elhisse-clprepas.github.io/atelier-seance-26-ln-ia/",
+  "date": "2026-12-21T13:50:26.198Z",
+  "checks": [
+    {
+      "name": "Accueil HTTP 200",
+      "ok": true
+    },
+    {
+      "name": "Onze rubriques",
+      "ok": true
+    },
+    {
+      "name": "Titre unique",
+      "ok": true
+    },
+    {
+      "name": "Date S26",
+      "ok": true
+    },
+    {
+      "name": "Cas réel",
+      "ok": true
+    },
+    {
+      "name": "Métadonnées",
+      "ok": true
+    },
+    {
+      "name": "Ancre #contenu",
+      "ok": true
+    },
+    {
+      "name": "Ancre #accueil",
+      "ok": true
+    },
+    {
+      "name": "Ancre #livrables",
+      "ok": true
+    },
+    {
+      "name": "Ancre #structure",
+      "ok": true
+    },
+    {
+      "name": "Ancre #atelier",
+      "ok": true
+    },
+    {
+      "name": "Ancre #prompt-maitre",
+      "ok": true
+    },
+    {
+      "name": "Ancre #controle",
+      "ok": true
+    },
+    {
+      "name": "Ancre #ressources",
+      "ok": true
+    },
+    {
+      "name": "Ressource /atelier-seance-26-ln-ia/demonstration-reelle/index.html",
+      "ok": true
+    },
+    {
+      "name": "Ressource /atelier-seance-26-ln-ia/ressources-candidat/CONDUCTEUR-REPRISE-S25-S26.md",
+      "ok": true
+    },
+    {
+      "name": "Ressource /atelier-seance-26-ln-ia/demonstration-reelle/documents/06-portfolio-preuves-v1.md",
+      "ok": true
+    },
+    {
+      "name": "Ressource /atelier-seance-26-ln-ia/demonstration-reelle/documents/03-matrice-competences-preuves.md",
+      "ok": true
+    },
+    {
+      "name": "Ressource /atelier-seance-26-ln-ia/demonstration-reelle/preuves/P07.md",
+      "ok": true
+    },
+    {
+      "name": "Ressource /atelier-seance-26-ln-ia/images/affiches-s26/Affiche-presentation-s26.webp",
+      "ok": true
+    },
+    {
+      "name": "Ressource /atelier-seance-26-ln-ia/ressources-candidat/PROMPT-MAITRE-STANDARD-AGENT-WORK-MODULE-07-PORTFOLIO-S25-S26-GITHUB-PAGES-LN-IA-V1.md",
+      "ok": true
+    },
+    {
+      "name": "Ressource /atelier-seance-26-ln-ia/ressources-candidat/FEUILLE-DE-ROUTE-PORTFOLIO-MODULE-07-S25-S26-GITHUB-PAGES-LN-IA-V1.md",
+      "ok": true
+    },
+    {
+      "name": "Ressource /atelier-seance-26-ln-ia/guides/mini-guide-candidat-construire-mini-site-seance-26-ln-ia-v1.pdf",
+      "ok": true
+    },
+    {
+      "name": "Ressource /atelier-seance-26-ln-ia/telechargements/pack-mini-site-s26-candidat-automne-2026.zip",
+      "ok": true
+    },
+    {
+      "name": "Personnalisation locale",
+      "ok": true
+    },
+    {
+      "name": "Checklist persistante",
+      "ok": true
+    },
+    {
+      "name": "Mobile sans débordement",
+      "ok": true
+    },
+    {
+      "name": "Dix preuves réelles",
+      "ok": true
+    },
+    {
+      "name": "Quatorze vues",
+      "ok": true
+    },
+    {
+      "name": "Aucune erreur JavaScript",
+      "ok": true
+    },
+    {
+      "name": "Aucune ressource en erreur",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "failures": []
+}

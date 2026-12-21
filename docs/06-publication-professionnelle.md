@@ -20,3 +20,8 @@
 Pas de lecteur d’écran ni d’appareil mobile physique testé. Le classement SEO n’est pas garanti. Les résultats historiques des anciens ateliers restent datés. Le ZIP candidat n’est pas régénéré. Le lanceur fournit un serveur de présentation locale ; la publication publique est assurée par GitHub Pages.
 
 Les rapports JSON sont conservés dans `rapports/`. Les captures de recette restent locales et sont exclues de Git. L’état du déploiement et la recette publique sont consignés après publication.
+
+## Compatibilité du dépôt Git
+
+
+Le depot local reste au format SHA-1. Le serveur distant annonce explicitement object-format=sha256. Windows refuse le deplacement de .git. Un depot nu .git-publication-sha256, exclu de Git, recoit donc le meme historique via fast-export/fast-import et sert au push. Les identifiants des commits different ; les fichiers sont identiques. Le script scripts/publier-github.ps1 automatise cette conversion. Aucun fichier non suivi ne fait partie de la publication.

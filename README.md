@@ -45,3 +45,5 @@ Dépôt : https://github.com/elhisse-CLPrepas/atelier-seance-26-ln-ia
 Site : https://elhisse-clprepas.github.io/atelier-seance-26-ln-ia/
 
 Références techniques : https://vite.dev/guide/static-deploy et https://getbootstrap.com/docs/5.3/customize/
+
+Pour publier apres vos commits locaux : `powershell -ExecutionPolicy Bypass -File scripts/publier-github.ps1`. Le serveur distant demande SHA-256 ; le script convertit uniquement les fichiers et commits suivis vers un depot de publication local distinct, puis pousse main. Le depot de travail initial est conserve.

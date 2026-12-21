@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vite/
+*.log
+.env*
+/*.zip
+*.backup-*
+prive/
+captures-privees/
+credentials.json
+tokens.json
+rapports/*.png
+playwright-report/
+test-results/

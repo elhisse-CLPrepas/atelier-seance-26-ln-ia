@@ -1,0 +1,20 @@
+:root {
+  color-scheme: dark;
+  --color-background: #06111f;
+  --color-background-soft: #0a1b2f;
+  --color-surface: #102640;
+  --color-surface-raised: #15304e;
+  --color-text: #f7fbff;
+  --color-muted: #b7c6d6;
+  --color-accent: #43d9e8;
+  --color-accent-dark: #087d8a;
+  --color-highlight: #d8b35f;
+  --color-danger: #ffcf8a;
+  --color-border: rgba(183, 198, 214, 0.22);
+  --shadow-soft: 0 1.4rem 3.8rem rgba(0, 0, 0, 0.24);
+  --radius-small: 0.65rem;
+  --radius-medium: 1.1rem;
+  --radius-large: 1.75rem;
+  --content-width: 76rem;
+  --reading-width: 72ch;
+}

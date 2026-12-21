@@ -1,0 +1,16 @@
+*.css text eol=lf
+*.html text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.svg text eol=lf
+*.pdf binary
+*.png binary
+*.zip binary
+*.cmd text eol=crlf
+*.mjs text eol=lf
+*.yml text eol=lf
+*.webp binary
+public/demonstration-reelle/** -text
+*.md whitespace=-blank-at-eol,-blank-at-eof
+public/demonstration-reelle/** whitespace=-blank-at-eol,-blank-at-eof

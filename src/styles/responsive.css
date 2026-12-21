@@ -1,0 +1,115 @@
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (max-width: 64rem) {
+  nav {
+    align-items: flex-start;
+    flex-direction: column;
+    padding-block: 0.85rem;
+  }
+
+  nav ul {
+    width: 100%;
+    padding-block-end: 0.2rem;
+    overflow-x: auto;
+  }
+
+  nav li {
+    flex: 0 0 auto;
+  }
+
+  html {
+    scroll-padding-top: 8.5rem;
+  }
+}
+
+@media (max-width: 46rem) {
+  main,
+  nav {
+    width: min(100% - 1.5rem, var(--content-width));
+  }
+
+  .card-grid,
+  .control-grid,
+  .comparison {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-mark {
+    width: 9rem;
+  }
+
+  .brand-logo {
+    width: 6rem;
+    height: 1.9rem;
+  }
+
+  .brand span {
+    display: none;
+  }
+
+  .profile-form {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-form label,
+  .profile-form label:nth-of-type(1),
+  .profile-form label:nth-of-type(2),
+  .profile-form button {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .resource-flash-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .resource-3d-card {
+    min-height: 14rem;
+    transform: none;
+  }
+
+  .resource-download-card {
+    grid-template-columns: auto 1fr;
+  }
+
+  .resource-download-action {
+    grid-column: 1 / -1;
+  }
+
+  .method {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .method li:not(:last-child)::after {
+    content: '↓';
+  }
+
+  dl > div {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+
+  section {
+    padding-block: 4rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  .numbered {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

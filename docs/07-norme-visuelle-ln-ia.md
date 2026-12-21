@@ -21,3 +21,11 @@ Captures inspectées : accueil bureau avec sommaire complet, rubrique Méthode a
 Le premier contrôle de rubrique active a révélé un double décalage entre scroll-padding et scroll-margin. Le décalage est maintenant porté uniquement par scroll-padding ; le clic Méthode affiche le repère et active la bonne entrée du sommaire.
 
 Les résultats structurés locaux et publics figurent dans les fichiers de recette. Les contrôles vérifient le nom et l’ordre des rubriques, et non leur seul nombre. Les limites restent : aucun lecteur d’écran ni appareil mobile physique testé.
+
+## Publication confirmée
+
+- Site : https://elhisse-clprepas.github.io/atelier-seance-26-ln-ia/
+- Workflow réussi : https://github.com/elhisse-CLPrepas/atelier-seance-26-ln-ia/actions/runs/50832055498
+- Commit local : `7c2c32e` ; commit publié : `088543826bfe5298a6d85c9b74bfd50834a8ae420f9975b07e7cbcfacf4d744b`.
+- Recettes locale et publique : 56 contrôles conformes chacune, aucune exception JavaScript ni ressource en erreur.
+- Les rapports `rapports/recette-local.json` et `rapports/recette-public.json` correspondent à cette harmonisation.

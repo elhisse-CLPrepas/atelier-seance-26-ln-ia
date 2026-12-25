@@ -35,7 +35,11 @@ const checklist = (items, group) => `<ul class="checklist" data-checklist="${gro
   <li><label><input type="checkbox" data-check-id="${group}-${index}"> <span>${escapeHtml(item)}</span></label></li>`).join('')}
 </ul>`
 
-const externalLink = (resource) => `<a href="${resource.url}" rel="noopener noreferrer">${escapeHtml(resource.title)} <span class="external-label">(lien externe)</span></a>`
+const externalLink = (resource) => {
+  const local = ['127.0.0.1', 'localhost'].includes(location.hostname)
+  const url = local && resource.localUrl ? resource.localUrl : resource.url
+  return `<a href="${url}" rel="noopener noreferrer">${escapeHtml(resource.title)} <span class="external-label">(lien externe)</span></a>`
+}
 
 const header = document.querySelector('#site-header')
 const main = document.querySelector('#contenu')
@@ -74,6 +78,7 @@ main.innerHTML = `
       <a class="button" href="#livrables">Commencer l’atelier</a>
       ${externalLink(ressources[0])}
       ${externalLink(ressources[1])}
+      ${externalLink(ressources.find((item) => item.key === 'synthese-s26'))}
     </div>
     <aside class="profile-panel" data-profile-panel aria-labelledby="profile-title">
       <div>
@@ -277,6 +282,7 @@ footer.innerHTML = `
   <p>Contenu pédagogique à valider par le pilote humain. Support de présentation S26 · édition du 21 décembre 2026.</p>
   ${editionCandidat ? '' : `<p><a href="${publicPath('guides/mini-guide-candidat-construire-mini-site-seance-26-ln-ia-v1.pdf')}" download="mini-guide-candidat-construire-mini-site-seance-26-ln-ia-v1.pdf">Télécharger le mini-guide PDF candidat</a></p>
   <p><a href="${publicPath(`telechargements/${paquet.fichier}`)}" download="${paquet.fichier}">Télécharger le pack candidat ZIP</a></p>`}
+  <p>${externalLink(ressources.find((item) => item.key === 'synthese-s26'))}</p>
   <a href="#accueil">Retour en haut</a>`
 
 initRubrics()

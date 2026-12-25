@@ -9,6 +9,13 @@ export const ressources = Object.freeze([
     url: 'https://elhisse-clprepas.github.io/portfolio-formation-ia-ln-ia/',
     description: 'Consulter une ressource de démonstration, sans la confondre avec votre propre portfolio.',
   },
+  {
+    key: 'synthese-s26',
+    title: 'Carnet S26 — Les dix questions du portfolio',
+    url: 'https://elhisse-clprepas.github.io/synth-se-construction-portfolio-professionnel-S26/',
+    localUrl: 'http://127.0.0.1:4263/',
+    description: 'Dix questions-réponses, progression, affiche LN-IA et prompt maître pour construire votre portfolio.',
+  },
 ])
 
 export const documents = Object.freeze([

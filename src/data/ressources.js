@@ -12,7 +12,7 @@ export const ressources = Object.freeze([
   {
     key: 'synthese-s26',
     title: 'Carnet S26 — Les dix questions du portfolio',
-    url: 'https://elhisse-clprepas.github.io/synth-se-construction-portfolio-professionnel-S26/',
+    url: 'https://elhisse-clprepas.github.io/synthese-construction-portfolio-professionnel-S26/',
     localUrl: 'http://127.0.0.1:4263/',
     description: 'Dix questions-réponses, progression, affiche LN-IA et prompt maître pour construire votre portfolio.',
   },
